@@ -1,0 +1,9 @@
+/* 教师首页样式 */
+.teacher-home {
+    padding: 10px;
+}
+
+.el-card {
+    --el-card-border-color: #e6e6e6;
+    --el-card-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}

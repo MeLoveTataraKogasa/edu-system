@@ -1,0 +1,16 @@
+/* 选课页面样式 */
+.select-course {
+    padding: 10px;
+}
+
+.search-bar {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.el-button:disabled {
+    background-color: #ccc;
+    border-color: #ccc;
+}

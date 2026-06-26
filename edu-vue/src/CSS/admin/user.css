@@ -1,0 +1,16 @@
+/* 用户管理样式 */
+.user-manage {
+    padding: 10px;
+}
+
+.search-bar {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.el-table {
+    --el-table-header-text-color: #333;
+    --el-table-row-hover-bg-color: #f5f7fa;
+}
